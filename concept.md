@@ -2,18 +2,6 @@
 
 Mijn concept is een app voor mensen die een klusser nodig hebben. deze mensen vullen een paar voorkeuren in op een formulier en aan de hand van die resultaten krijgen ze een aantal suggesties van klussers die de klus voor die gene zou kunnen klaren.
 
-## Job Stories
-
-- Wanneer ik een bouwvakker zoek, wil ik sorteren op bouwvakkers die goedkoop zijn. zodat de klus niet te veel kost.
-
-- Wanneer ik een klus zoek, wil ik dat er genoeg tijd wordt gegeven. zodat ik het niet af hoef te raffelen.
-
-- Wanneer ik een bouwvakker zoek, wil ik dat hij de materialen aanschaft. Zodat ik niet de verkeerde materialen koop omdat ik hier niet veel verstand van heb.
-
-- Wanneer ik een klus zoek, dan wil ik dat ik er genoeg voor betaald worden, zodat ik mijn gezin kan onderhouden.
-
-- Wanneer ik een bouwvakker zoek, dan wil ik dat de bouwvakker komt kijken bij de klus zodat hij een goede offerte kan maken waarin staat hoe lang het ongeveer gaat duren en hoeveel het ongeveer kost.
-
 ## Wireframes
 
 <img width="549" alt="Schermafbeelding 2022-04-07 om 15 19 19" src="https://user-images.githubusercontent.com/82580596/162208130-c772d6d4-7955-46b2-ac0b-83e938259fb4.png">
