@@ -16,7 +16,7 @@ Mijn concept is een app voor mensen die een klusser nodig hebben. deze mensen vu
 
 ## Wireframes
 
-![Wireframes](wireframe.png)
+<img width="549" alt="Schermafbeelding 2022-04-07 om 15 19 19" src="https://user-images.githubusercontent.com/82580596/162208130-c772d6d4-7955-46b2-ac0b-83e938259fb4.png">
 
 ## Requirements List
 
